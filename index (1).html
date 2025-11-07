@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu portifolio</title>
+  <link rel="icon" type="img/png" href="img/Group 5 (3).png">
+  <link rel="stylesheet" href="css/cabecaclho.css">
+  <link rel="stylesheet" href="css/inicio.css">
+  <link rel="stylesheet" href="css/sobre.css">
+  <link rel="stylesheet" href="css/habilidades.css">
+  <link rel="stylesheet" href="css/contato.css">
+  <link rel="stylesheet" href="css/rodape.css">
+  <link rel="stylesheet" href="css/modal.css">
+  <script src="script.js" defer></script>
+  <script src="slide_script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+  <header>
+    <div id="cabecalho">
+      <div id="menu">
+        <img src="img/Group 5 (3).png" id="logo" alt="">
+        <div class="botao">
+          <a href="#main" class="nav-link" id="nav-inicio">Inicio </a>
+          <a href="#sobre" class="nav-link" id="nav-sobre">sobre </a>
+          <a href="#habilidades" class="nav-link" id="nav-projetos">Projetos </a>
+          <a href="#contato" class="nav-link" id="nav-contato">Contato </a>
+        </div>
+
+
+
+        <label class="switch">
+          <input id="input" type="checkbox" onclick="lightmode()" />
+          <div class="slider round">
+            <div class="sun-moon">
+              <svg id="moon-dot-1" class="moon-dot" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg id="moon-dot-2" class="moon-dot" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg id="moon-dot-3" class="moon-dot" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg id="light-ray-1" class="light-ray" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg id="light-ray-2" class="light-ray" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg id="light-ray-3" class="light-ray" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+
+              <svg id="cloud-1" class="cloud-dark" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg id="cloud-2" class="cloud-dark" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg id="cloud-3" class="cloud-dark" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg id="cloud-4" class="cloud-light" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg id="cloud-5" class="cloud-light" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+              <svg id="cloud-6" class="cloud-light" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="50"></circle>
+              </svg>
+            </div>
+            <div class="stars">
+              <svg id="star-1" class="star" viewBox="0 0 20 20">
+                <path
+                  d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z">
+                </path>
+              </svg>
+              <svg id="star-2" class="star" viewBox="0 0 20 20">
+                <path
+                  d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z">
+                </path>
+              </svg>
+              <svg id="star-3" class="star" viewBox="0 0 20 20">
+                <path
+                  d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z">
+                </path>
+              </svg>
+              <svg id="star-4" class="star" viewBox="0 0 20 20">
+                <path
+                  d="M 0 10 C 10 10,10 10 ,0 10 C 10 10 , 10 10 , 10 20 C 10 10 , 10 10 , 20 10 C 10 10 , 10 10 , 10 0 C 10 10,10 10 ,0 10 Z">
+                </path>
+              </svg>
+            </div>
+          </div>
+        </label>
+
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <div id="esquerda-main">
+      <div class="text-esquerda">
+        <span id="ola-text">Olá, eu sou</span>
+        <h1 id="nome-text">João Paulo</h1>
+        <h2 id="dev-text"> &lt;/> desenvolvedor web</h2>
+      </div>
+      <div class="btns-botoes">
+        <a class="baixar-btn" id="baixar-curriculo">
+          Ver currículo</a>
+        <a class="contato-btn">
+          Contato
+        </a>
+
+      </div>
+      <a href="#sobre" class="seta-page">
+        <svg width="64px" height="64px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:sketch="http://www.bohemiancoding.com/sketch/ns" fill="#bf3131"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <title>arrow-down-circle</title> <desc>Created with Sketch Beta.</desc> <defs> </defs> <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" sketch:type="MSPage"> <g id="Icon-Set" sketch:type="MSLayerGroup" transform="translate(-412.000000, -1087.000000)" fill="#bf3131"> <path d="M428,1117 C420.268,1117 414,1110.73 414,1103 C414,1095.27 420.268,1089 428,1089 C435.732,1089 442,1095.27 442,1103 C442,1110.73 435.732,1117 428,1117 L428,1117 Z M428,1087 C419.163,1087 412,1094.16 412,1103 C412,1111.84 419.163,1119 428,1119 C436.837,1119 444,1111.84 444,1103 C444,1094.16 436.837,1087 428,1087 L428,1087 Z M433.121,1102.46 L429,1106.59 L429,1096 C429,1095.45 428.553,1095 428,1095 C427.448,1095 427,1095.45 427,1096 L427,1106.59 L422.879,1102.46 C422.488,1102.07 421.855,1102.07 421.465,1102.46 C421.074,1102.86 421.074,1103.49 421.465,1103.88 L427.121,1109.54 C427.361,1109.78 427.689,1109.85 428,1109.79 C428.311,1109.85 428.639,1109.78 428.879,1109.54 L434.535,1103.88 C434.926,1103.49 434.926,1102.86 434.535,1102.46 C434.146,1102.07 433.512,1102.07 433.121,1102.46 L433.121,1102.46 Z" id="arrow-down-circle" sketch:type="MSShapeGroup"> </path> </g> </g> </g></svg>
+      </a>
+    </div>
+
+    <div id="foto-inicio"><img id="foto-inicio00" src="img/FOTO01.png" alt=""></div>
+
+  </main>
+
+
+  <section id="sobre">
+    
+
+    <div id="conteiner-sobre">
+
+      <div id="foto-sobre">
+        <div class="cards">
+          <figure class="card">
+          </figure>
+        </div>
+      </div>
+
+
+
+
+      <div class="vscode-window">
+        <div class="title-bar">
+          Sobre_mim.html
+          <div class="window-controls">
+            <div class="minimize"></div>
+            <div class="maximize"></div>
+          </div>
+        </div>
+
+        <input class="i" type="radio" name="tab" id="tab-html" checked="" />
+        <input class="i" type="radio" name="tab" id="tab-css" />
+        <input class="i" type="radio" name="tab" id="tab-js" />
+
+        <div class="tabs">
+          <label class="l" for="tab-html">index.html</label>
+          <label class="l" for="tab-css">style.css</label>
+          <label class="l" for="tab-js">script.js</label>
+        </div>
+
+        <div class="code-panel">
+          <div id="html-panel" class="panel">
+            <div class="comment">&lt;!-- HTML File --&gt;</div>
+            &lt;<span class="keyword">!DOCTYPE</span> html&gt;<br />
+            &lt;html lang=<span class="string">"en"</span>&gt;<br />
+            &lt;head&gt;<br />
+            &nbsp;&nbsp;&lt;<span class="keyword">meta</span> charset=<span class="string">"UTF-8"</span>&gt;<br />
+            &nbsp;&nbsp;&lt;<span class="keyword">title</span>&gt;João Paulo&lt;/<span
+              class="keyword">title</span>&gt;<br />
+            &lt;/head&gt;<br />
+            &lt;body&gt;<br /> <br />
+            &nbsp;&nbsp;&lt;<span class="keyword">h1</span>&gtSobre mim&lt;/<span class="keyword">h1</span>&gt;<br />
+
+
+            &nbsp;&nbsp;&lt;<span class="keyword">h2</span>&gtSou apaixonado por tecnologia e sempre busco
+            transformar ideias <br />em soluções práticas.&lt;/<span class="keyword">h2</span>&gt;<br /> <br />
+
+
+            &lt;/body&gt;<br />
+            &lt;/html&gt;
+          </div>
+
+          <div id="css-panel" class="panel">
+            <div class="comment">/* CSS file */</div>
+            <span class="keyword">body</span> {<br />
+            &nbsp;&nbsp;<span class="attr">background</span>:
+            <span class="value">#1e1e1e</span>;<br />
+            &nbsp;&nbsp;<span class="attr">color</span>:
+            <span class="value">#d4d4d4</span>;<br />
+            }
+          </div>
+
+          <div id="js-panel" class="panel">
+            <div class="comment">// JS file</div>
+            <span class="keyword">function</span> helloWorld() {<br />
+            &nbsp;&nbsp;console.log(<span class="string">"Hello world!"</span>);<br />
+            }
+          </div>
+        </div>
+      </div>
+
+
+
+    </div>
+  </section>
+
+
+
+  <section id="habilidades">
+    
+
+    <svg id="pontosCarro" width="29" height="586" viewBox="0 0 29 586" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <line x1="15.5" x2="15.5" y2="161" stroke="#BF3131" stroke-width="3" />
+      <circle cx="15" cy="183" r="14" fill="#BF3131" />
+      <line x1="14.5" y1="208" x2="14.5" y2="369" stroke="#BF3131" stroke-width="3" />
+      <line x1="14.5" y1="425" x2="14.5" y2="586" stroke="#BF3131" stroke-width="3" />
+      <circle cx="14" cy="391" r="14" fill="#BF3131" />
+    </svg>
+
+
+
+
+
+    <div class="carousel-container">
+
+
+
+      <button id="prev">▲</button>
+
+      <div class="carousel-wrapper">
+        <div class="carousel">
+
+          <div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+              alt="HTML5"></div>
+          <div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+              alt="CSS3"></div>
+          <div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"
+              alt="Figma"></div>
+          <div class="slide"><img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+              alt="JavaScript"></div>
+
+
+          <div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+              alt="HTML5"></div>
+          <div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+              alt="CSS3"></div>
+          <div class="slide"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"
+              alt="Figma"></div>
+          <div class="slide"><img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+              alt="JavaScript"></div>
+        </div>
+      </div>
+      <button id="next">▼</button>
+    </div>
+    <div id="skils1">
+      <div id="skills2">
+        <div id="skills-title">
+          <h1> <span id="minhas-vermelho"> Minhas </span> <span id="habilida-branco">Habilidades</span></h1>
+        </div>
+
+
+        <div id="skils">
+          Manutenção e configuração de hardware<br>
+          Windows - Nível Básico<br>
+          Pacote Office (Word, Excel, PowerPoint) - Nível Básico <br>
+          Curso técnico de Programação - Em andamento<br>
+          Fundamentos do Hardware do Computador (Cisco networking Academy) <br>
+          Curso de inglês intermediário (2023) <br>
+
+        </div>
+      </div>
+
+    </div>
+
+
+
+  </section>
+
+
+
+
+  <section id="contato">
+
+<div id="container-contato">
+
+<div class="projetos-contato"> <h1> Projetos </h1></div>
+
+<section id="sectionProj">
+<div id="not_found">
+  <div><img src="img/not_found.png" alt=""></div>
+  <div><img src="img/not_found.png" alt=""></div> 
+  <div><img src="img/not_found.png" alt=""></div>  
+  <div><img src="img/not_found.png" alt=""></div>
+</div>
+</section>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+  </section>
+
+
+
+
+  <div id="modal-curriculo" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <iframe src="https://docs.google.com/document/d/1fbE8u245HMlHLoCWnUZfLpYuFjqKlss0Bp1KWe0IF7M/edit?usp=sharing"
+        width="100%" height="600px"></iframe>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <h1 class="titulo">Contato</h1>
+
+      <div class="contato-info">
+        <div class="info-item">
+          <button class="button">
+            <svg viewBox="0 0 24 24" fill="none" height="24" width="24" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path clip-rule="evenodd"
+                d="M3 8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8Zm5-3a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3H8Zm7.597 2.214a1 1 0 0 1 1-1h.01a1 1 0 1 1 0 2h-.01a1 1 0 0 1-1-1ZM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm-5 3a5 5 0 1 1 10 0 5 5 0 0 1-10 0Z"
+                fill="currentColor" fill-rule="evenodd"></path>
+            </svg>
+          </button>
+          <p>Paulo.jpc014@gmail.com</p>
+        </div>
+
+        <div class="info-item">
+          <button class="button">
+            <svg viewBox="0 0 24 24" fill="none" height="24" width="24" xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true">
+              <path clip-rule="evenodd"
+                d="M12 4a8 8 0 0 0-6.895 12.06l.569.718-.697 2.359 2.32-.648.379.243A8 8 0 1 0 12 4ZM2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10a9.96 9.96 0 0 1-5.016-1.347l-4.948 1.382 1.426-4.829-.006-.007-.033-.055A9.958 9.958 0 0 1 2 12Z"
+                fill="currentColor" fill-rule="evenodd"></path>
+              <path
+                d="M16.735 13.492c-.038-.018-1.497-.736-1.756-.83a1.008 1.008 0 0 0-.34-.075c-.196 0-.362.098-.49.291-.146.217-.587.732-.723.886-.018.02-.042.045-.057.045-.013 0-.239-.093-.307-.123-1.564-.68-2.751-2.313-2.914-2.589-.023-.04-.024-.057-.024-.057.005-.021.058-.074.085-.101.08-.079.166-.182.249-.283l.117-.14c.121-.14.175-.25.237-.375l.033-.066a.68.68 0 0 0-.02-.64c-.034-.069-.65-1.555-.715-1.711-.158-.377-.366-.552-.655-.552-.027 0 0 0-.112.005-.137.005-.883.104-1.213.311-.35.22-.94.924-.94 2.16 0 1.112.705 2.162 1.008 2.561l.041.06c1.161 1.695 2.608 2.951 4.074 3.537 1.412.564 2.081.63 2.461.63.16 0 .288-.013.4-.024l.072-.007c.488-.043 1.56-.599 1.804-1.276.192-.534.243-1.117.115-1.329-.088-.144-.239-.216-.43-.308Z"
+                fill="currentColor"></path>
+            </svg>
+          </button>
+          <p>+55 31 9 8707-4600</p>
+        </div>
+      </div>
+
+      <div class="social">
+        <button class="button">
+          <svg viewBox="0 0 24 24" fill="currentColor" height="24" width="24" xmlns="http://www.w3.org/2000/svg">
+            <path clip-rule="evenodd"
+              d="M22 5.892a8.178 8.178 0 0 1-2.355.635 4.074 4.074 0 0 0 1.8-2.235 8.343 8.343 0 0 1-2.605.981A4.13 4.13 0 0 0 15.85 4a4.068 4.068 0 0 0-4.1 4.038c0 .31.035.618.105.919A11.705 11.705 0 0 1 3.4 4.734a4.006 4.006 0 0 0 1.268 5.392 4.165 4.165 0 0 1-1.859-.5v.05A4.057 4.057 0 0 0 6.1 13.635a4.192 4.192 0 0 1-1.856.07 4.108 4.108 0 0 0 3.831 2.807A8.36 8.36 0 0 1 2 18.184 11.732 11.732 0 0 0 8.291 20 11.502 11.502 0 0 0 19.964 8.5c0-.177 0-.349-.012-.523A8.143 8.143 0 0 0 22 5.892Z"
+              fill-rule="evenodd"></path>
+          </svg>
+        </button>
+
+        <button class="button">
+          <svg viewBox="0 0 24 24" fill="currentColor" height="24" width="24" xmlns="http://www.w3.org/2000/svg">
+            <path clip-rule="evenodd"
+              d="M21.7 8.037a4.26 4.26 0 0 0-.789-1.964 2.84 2.84 0 0 0-1.984-.839c-2.767-.2-6.926-.2-6.926-.2s-4.157 0-6.928.2a2.836 2.836 0 0 0-1.983.839 4.225 4.225 0 0 0-.79 1.965 30.146 30.146 0 0 0-.2 3.206v1.5a30.12 30.12 0 0 0 .2 3.206c.094.712.364 1.39.784 1.972.604.536 1.38.837 2.187.848 1.583.151 6.731.2 6.731.2s4.161 0 6.928-.2a2.844 2.844 0 0 0 1.985-.84 4.27 4.27 0 0 0 .787-1.965 30.12 30.12 0 0 0 .2-3.206v-1.516a30.672 30.672 0 0 0-.202-3.206Zm-11.692 6.554v-5.62l5.4 2.819-5.4 2.801Z"
+              fill-rule="evenodd"></path>
+          </svg>
+        </button>
+
+        <button class="button">
+          <svg viewBox="0 0 24 24" fill="currentColor" height="24" width="24" xmlns="http://www.w3.org/2000/svg">
+            <path clip-rule="evenodd"
+              d="M12.006 2a9.847 9.847 0 0 0-6.484 2.44 10.32 10.32 0 0 0-3.393 6.17 10.48 10.48 0 0 0 1.317 6.955 10.045 10.045 0 0 0 5.4 4.418c.504.095.683-.223.683-.494 0-.245-.01-1.052-.014-1.908-2.78.62-3.366-1.21-3.366-1.21a2.711 2.711 0 0 0-1.11-1.5c-.907-.637.07-.621.07-.621.317.044.62.163.885.346.266.183.487.426.647.71.135.253.318.476.538.655a2.079 2.079 0 0 0 2.37.196c.045-.52.27-1.006.635-1.37-2.219-.259-4.554-1.138-4.554-5.07a4.022 4.022 0 0 1 1.031-2.75 3.77 3.77 0 0 1 .096-2.713s.839-.275 2.749 1.05a9.26 9.26 0 0 1 5.004 0c1.906-1.325 2.74-1.05 2.74-1.05.37.858.406 1.828.101 2.713a4.017 4.017 0 0 1 1.029 2.75c0 3.939-2.339 4.805-4.564 5.058a2.471 2.471 0 0 1 .679 1.897c0 1.372-.012 2.477-.012 2.814 0 .272.18.592.687.492a10.05 10.05 0 0 0 5.388-4.421 10.473 10.473 0 0 0 1.313-6.948 10.32 10.32 0 0 0-3.39-6.165A9.847 9.847 0 0 0 12.007 2Z"
+              fill-rule="evenodd"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    
+    </footer>
+    <div class="footer-bottom">
+      <p>© 2025 João Paulo Costa Souza. Todos os direitos reservados.</p>
+    </div>
+</body>
+
+</html>

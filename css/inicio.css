@@ -1,0 +1,87 @@
+
+*{scroll-behavior: smooth;}
+
+.claro{
+  background-color: rgb(255, 0, 0);
+}
+
+main {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-items: center;
+  align-items: center;
+  height: 80vh;
+  position: relative;
+}
+
+main span {
+  font-size: 38px;
+  color: #ffffff;
+}
+
+main h1 {
+  font-size: 64px;
+  color: #bf3131;
+  line-height: 90px;
+}
+main h2 {
+  color: #ffffff;
+}
+.btns-botoes {
+  display: flex;
+  gap: 70px;
+margin-top: 50px;
+}
+.baixar-btn {
+  font-size: 20px;
+  background-color: #bf3131;
+  width: 200px;
+  height: 67px;
+  border-radius: 50px;
+  text-align: center;
+  line-height: 67px;
+
+}
+.contato-btn {
+  font-size: 22px;
+  border: 1px solid #bf3131;
+  border-color: BF3131;
+  border-radius: 50px;
+  width: 200px;
+  height: 67px;
+  text-align: center;
+  line-height: 67px;
+
+}
+main a {
+  border-radius: 40px;
+}
+.baixar-btn:hover {
+  transform: scale(1.1);
+}
+
+.contato-btn:hover {
+  transform: scale(1.1);
+}
+
+#foto-inicio00{
+ z-index: 1;
+ position: relative;
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+  scale: 1.3;
+}
+
+
+
+
+.seta-page{position: absolute;
+bottom: 10px;
+left: 50%;
+transform: translateX(-50%);}
+
+
+.seta-page svg{fill: #bf3131;}
